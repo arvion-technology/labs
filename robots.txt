@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arvion-technology.github.io/labs/sitemap.xml
